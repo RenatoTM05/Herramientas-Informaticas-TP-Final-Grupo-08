@@ -12,3 +12,10 @@ node_modules/
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Archivo de contexto para la I.A
+context.md
+
+# Volúmenes y datos locales
+pgdata/
+pgadmin_data
